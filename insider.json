@@ -1,8 +1,57 @@
 {
-  "currentVersion": "3.7.0",
-  "currentBuild": 77,
-  "releaseDate": "2026-11-14",
+  "currentVersion": "3.7.2",
+  "currentBuild": 79,
+  "releaseDate": "2026-12-15",
   "changeLog": [
+    {
+      "build": 79,
+      "version": "3.7.2",
+      "changes": [
+        {
+          "title": "⚡ Improvements",
+          "items": [
+            {
+              "label": "Removed early access and insider builds and configurations. The app is now completely free."
+            },
+            {
+              "label": "Removed `LowDB` and made `SQLite` the default storage."
+            },
+            {
+              "label": "Polished the plugins page design."
+            },
+            {
+              "label": "UI elements now have a subtle border."
+            }
+          ]
+        },
+        {
+          "title": "🐛 Bug Fixes",
+          "items": [
+            {
+              "label": "Fixed tabs sometimes not showing the session title."
+            },
+            {
+              "label": "Fixed favicons sometimes not updating."
+            }
+          ]
+        },
+        {
+          "title": "📌 Minor Changes",
+          "items": [
+            {
+              "label": "Redesigned the update section on the dashboard page."
+            },
+            {
+              "label": "Hid the credits section when there are no sponsors."
+            },
+            {
+              "label": "Added subtle Discord and Patreon links above the settings dock."
+            }
+          ]
+        }
+      ],
+      "releaseDate": "2026-12-15"
+    },
     {
       "build": 77,
       "version": "3.7.0",
